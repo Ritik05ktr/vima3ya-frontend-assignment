@@ -1,0 +1,45 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #0a0a0f;
+  color: #e0e0f0;
+  font-family: "Courier New", monospace;
+}
+
+.header {
+  padding: 2rem 2.5rem 1rem;
+  border-bottom: 1px solid #1a1a2e;
+}
+
+.title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #c8c6ff;
+  margin: 0 0 0.3rem;
+}
+
+.subtitle {
+  font-size: 0.75rem;
+  letter-spacing: 0.2em;
+  color: #4a4a6a;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.viewerContainer {
+  flex: 1;
+  width: 100%;
+  min-height: 0;
+}
+
+.footer {
+  padding: 0.8rem 2.5rem;
+  border-top: 1px solid #1a1a2e;
+  font-size: 0.7rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #3a3a5a;
+}

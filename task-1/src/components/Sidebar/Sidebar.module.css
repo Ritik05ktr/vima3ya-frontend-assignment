@@ -1,0 +1,153 @@
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 260px;
+  height: 100vh;
+  background-color: #1a1a1a;
+  color: #f4f3ef;
+  display: flex;
+  flex-direction: column;
+  padding: 40px 28px;
+  box-sizing: border-box;
+  z-index: 10;
+  overflow: hidden;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 48px;
+}
+
+.brandMark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  background-color: #f4f3ef;
+  color: #1a1a1a;
+  font-size: 0.8rem;
+  font-weight: 800;
+  border-radius: 6px;
+  letter-spacing: -0.02em;
+}
+
+.brandName {
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: #f4f3ef;
+}
+
+.navLabel {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #666;
+  margin: 0 0 24px;
+}
+
+.nav {
+  flex: 1;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.listItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  position: relative;
+  padding-bottom: 32px;
+}
+
+.listItem:last-child {
+  padding-bottom: 0;
+}
+
+.connector {
+  position: absolute;
+  left: 15px;
+  top: 32px;
+  width: 2px;
+  height: calc(100% - 16px);
+  background-color: #333;
+  transition: background-color 0.4s ease;
+}
+
+.connectorActive {
+  background-color: #f4f3ef;
+}
+
+.bullet {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 2px solid #444;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #555;
+  flex-shrink: 0;
+  transition:
+    background-color 0.3s ease,
+    border-color 0.3s ease,
+    color 0.3s ease;
+  z-index: 1;
+  background-color: #1a1a1a;
+}
+
+.bulletActive {
+  background-color: #f4f3ef;
+  border-color: #f4f3ef;
+  color: #1a1a1a;
+}
+
+.sectionInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding-top: 4px;
+}
+
+.sectionLabel {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #555;
+  transition: color 0.3s ease;
+}
+
+.sectionLabelActive {
+  color: #f4f3ef;
+}
+
+.sectionSublabel {
+  font-size: 0.75rem;
+  color: #444;
+}
+
+.sidebarFooter {
+  font-size: 0.72rem;
+  color: #3a3a3a;
+  letter-spacing: 0.04em;
+  border-top: 1px solid #2a2a2a;
+  padding-top: 20px;
+  margin-top: auto;
+}
+
+.sidebarFooter p {
+  margin: 0;
+}
